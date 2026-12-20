@@ -8,7 +8,7 @@
 
   BEFORE YOU PUBLISH
   - Search this file for "TODO" and replace each one (LinkedIn, email, current project).
-  - Lines inside <!-- ... --> comments are invisible on GitHub. Uncomment them when you have the real thing.-->
+  - Lines inside <!-- ...comments are invisible on GitHub. Uncomment them when you have the real thing.-->
 
 <h1 align="center">Tharusha Lakshan</h1>
 
